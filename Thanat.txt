@@ -7,7 +7,7 @@
 </head>
 <body bgcolor="#99CCFF"></body>
 <!-- ส่วนเเนะนําตัว -->
-<div align="center"><img src="WIN_20261125"
+<div align="center"><img src=std23361.png "width=""300"></div>
  <h2 align=center ><b>ด.ช.ธนัช ทองธรรมชาติ</b></h2>
      <p>ชื่อเล่น : สตางค์</p>
      <p>นักเรียนมัธยมศึกษาปีที่ 2</p>
